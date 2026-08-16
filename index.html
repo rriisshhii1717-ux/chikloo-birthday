@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LEVEL 24 UNLOCKED — CHIKLOO'S SECRET BIRTHDAY</title>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<style>
+:root{--bg:#0b0b10;--accent:#ff4d6d;--accent-glow:rgba(255,77,109,.45);--card-bg:#161622;--card-border:#2a2a3d;--text:#f3f3f8;--muted:#9595a8;--font-mono:'Courier New',Courier,monospace;--font-main:'Segoe UI',system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;user-select:none}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);font-family:var(--font-main);overflow-x:hidden;min-height:100vh;display:flex;justify-content:center;align-items:center;transition:background-color 1.2s ease}.screen{display:none;width:100%;max-width:620px;padding:2rem 1.5rem;text-align:center;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease;min-height:100vh}.screen.active{display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:1;transform:translateY(0)}h1,h2,h3{font-weight:700;margin-bottom:.8rem}p{color:var(--muted);font-size:1.05rem;line-height:1.6;margin-bottom:1.2rem}.btn{background:var(--card-bg);color:var(--text);border:1px solid var(--accent);padding:.85rem 1.9rem;font-size:1rem;font-weight:600;border-radius:50px;cursor:pointer;box-shadow:0 0 16px var(--accent-glow);transition:transform .2s,background .2s,box-shadow .2s;margin-top:1rem}.btn:hover{transform:scale(1.04);background:var(--accent);color:#fff}.terminal-box{font-family:var(--font-mono);background:#000;border:1px solid #333;padding:1.4rem;border-radius:8px;text-align:left;width:100%;box-shadow:0 0 20px rgba(0,255,100,.12);margin-bottom:1.5rem}.terminal-line{margin-bottom:.5rem;font-size:.95rem;color:#00ff66}.terminal-line.error{color:#ff3366;font-weight:bold}.box-grid,.hunt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;width:100%;margin:1.2rem 0}.mystery-box,.hunt-tile{background:var(--card-bg);border:1px solid var(--card-border);border-radius:12px;cursor:pointer;transition:transform .2s,border-color .2s}.mystery-box{padding:1.4rem .5rem;font-size:.85rem}.hunt-tile{height:80px;display:flex;align-items:center;justify-content:center;font-size:1.5rem}.mystery-box:hover,.hunt-tile:hover{transform:translateY(-4px);border-color:var(--accent)}.polaroid-container{perspective:1000px;width:270px;height:350px;margin:1rem auto;cursor:pointer}.polaroid{width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,.2,.2,1)}.polaroid.flipped{transform:rotateY(180deg)}.polaroid-front,.polaroid-back{position:absolute;width:100%;height:100%;backface-visibility:hidden;border-radius:8px;padding:1rem;box-shadow:0 10px 25px rgba(0,0,0,.5)}.polaroid-front{background:#fdfdfd;color:#111;display:flex;flex-direction:column;align-items:center}.polaroid-front img{width:100%;height:225px;object-fit:cover;border-radius:4px}.polaroid-front p{color:#222;margin-top:.8rem;font-size:.9rem;font-weight:700}.polaroid-back{background:var(--card-bg);color:var(--text);transform:rotateY(180deg);display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid var(--accent);padding:1.2rem}.polaroid-back p{color:var(--text)}.film-card,.info-card{background:var(--card-bg);border:1px solid var(--card-border);border-radius:14px;padding:1rem;width:100%;margin:1rem 0;box-shadow:0 8px 24px rgba(0,0,0,.4)}.film-img-box{width:100%;height:280px;border-radius:8px;overflow:hidden;border:1px solid #333}.film-img-box img{width:100%;height:100%;object-fit:cover}.film-caption{margin-top:.8rem;font-size:1rem;color:#f0f0f5;line-height:1.5}.trophy-icon{font-size:3.5rem;margin-bottom:.8rem;display:block;animation:float 2s ease-in-out infinite alternate}.quiz-options{display:flex;flex-direction:column;gap:.7rem;width:100%;margin-top:1rem}.quiz-btn{background:var(--card-bg);border:1px solid var(--card-border);color:var(--text);padding:.9rem 1.2rem;border-radius:8px;font-size:.95rem;cursor:pointer;text-align:left;transition:border-color .2s,background .2s}.quiz-btn:hover{border-color:var(--accent);background:rgba(255,77,109,.1)}.cake-container{position:relative;width:280px;height:240px;margin:1rem auto;display:flex;flex-direction:column;align-items:center}.cake{position:relative;width:200px;height:140px;margin-top:45px}.plate{position:absolute;bottom:-10px;left:-20px;width:240px;height:15px;background:#444;border-radius:10px}.layer{position:absolute;width:200px;border-radius:8px}.layer-bottom{height:50px;bottom:0;background:#e5989b}.layer-middle{height:45px;bottom:45px;background:#b5838d}.layer-top{height:40px;bottom:85px;background:#ffb4a2}.candle{position:absolute;width:10px;height:35px;background:repeating-linear-gradient(45deg,#fff,#fff 5px,var(--accent) 5px,var(--accent) 10px);border-radius:3px;cursor:pointer;z-index:10}.candle:nth-child(5){left:40px;top:-30px}.candle:nth-child(6){left:95px;top:-35px}.candle:nth-child(7){left:150px;top:-30px}.flame{position:absolute;top:-18px;left:50%;transform:translateX(-50%);width:12px;height:18px;background:radial-gradient(circle,#fff 10%,#ffd166 40%,#ff4d6d 80%);border-radius:50% 50% 20% 20%;box-shadow:0 0 15px #ffd166;animation:flicker .6s infinite alternate ease-in-out}.smoke{display:none;position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:6px;height:20px;background:rgba(255,255,255,.4);border-radius:50%;filter:blur(2px);animation:smokeRise 1.2s forwards ease-out}.candle.blown .flame{display:none}.candle.blown .smoke{display:block}.letter-box{background:rgba(22,22,34,.95);border:1px solid var(--accent);border-radius:16px;padding:1.8rem 1.4rem;width:100%;text-align:left;box-shadow:0 0 30px rgba(255,77,109,.2)}.fade-line{font-size:1.05rem;opacity:0;transform:translateY(12px);transition:all .9s ease;margin:.85rem 0;line-height:1.7;color:#f0f0f5}.fade-line.show{opacity:1;transform:translateY(0)}.fade-line.highlight{color:var(--accent);font-weight:700;font-size:1.15rem}.montage-wrapper{position:relative;width:100%;max-width:320px;height:330px;margin:1.5rem auto;border-radius:12px;overflow:hidden;border:2px solid var(--accent);background:#111}.montage-img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease-in-out}.montage-img.active-slide{opacity:1}.progress{height:4px;width:100%;background:#282838;border-radius:9px;overflow:hidden;margin-top:1rem}.progress>span{display:block;height:100%;width:0;background:var(--accent);transition:width .4s}.tiny{font-size:.82rem}.pulse{animation:pulse 1.5s infinite}.hidden{display:none!important}@keyframes float{from{transform:translateY(0)}to{transform:translateY(-7px)}}@keyframes flicker{0%{transform:translateX(-50%) scale(1) rotate(-2deg)}100%{transform:translateX(-50%) scale(1.15) rotate(2deg)}}@keyframes smokeRise{0%{opacity:.8;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,-25px) scale(2.5)}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,77,109,.35)}50%{box-shadow:0 0 0 10px rgba(255,77,109,0)}}
+@media(max-width:480px){.screen{padding:1.5rem 1rem}.montage-wrapper{height:360px}.film-img-box{height:300px}.polaroid-container{width:250px;height:330px}}
+
+    /* Improved scrapbook */
+    .scrapbook-board{width:100%;max-width:560px;margin:1rem auto 1.2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:16px;background:#11111a;border:1px solid #2d2d42;border-radius:18px;box-shadow:0 14px 35px rgba(0,0,0,.45);}
+    .scrap-photo{position:relative;background:#f7f4ef;padding:7px 7px 24px;border-radius:4px;box-shadow:0 8px 16px rgba(0,0,0,.45);transform:rotate(-2deg);transition:transform .25s,scale .25s;}
+    .scrap-photo:nth-child(even){transform:rotate(2.5deg);}.scrap-photo:hover{transform:rotate(0) scale(1.04);z-index:2}
+    .scrap-photo img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px;}
+    .scrap-photo span{position:absolute;bottom:4px;left:0;right:0;text-align:center;color:#222;font-family:'Comic Sans MS',cursive;font-size:.72rem;font-weight:700;}
+    .scrap-note{font-size:.9rem;margin-bottom:.5rem}
+    .gift-trigger{cursor:pointer;margin:1.5rem 0;padding:1.2rem;border:1px solid var(--accent);border-radius:18px;background:rgba(255,77,109,.06);box-shadow:0 0 25px var(--accent-glow);}
+    .gift-trigger span{font-size:4.8rem;display:block;animation:float 1.5s ease-in-out infinite alternate}.gift-trigger p{margin:.7rem 0 0;color:var(--accent);font-weight:800}
+    .name-roll{margin-top:1.2rem;line-height:2.1;font-size:1.15rem}
+    .video-surprise{width:100%;margin-top:1.2rem}
+    .curtain-stage{position:relative;height:280px;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 14px 35px rgba(0,0,0,.5);}
+    .curtain{position:absolute;top:0;width:51%;height:100%;background:linear-gradient(90deg,#fff,#f7f7fb 50%,#fff);z-index:3;box-shadow:0 0 28px rgba(255,255,255,.7);}
+    .curtain-left{left:0;animation:curtainLeft 2s cubic-bezier(.7,0,.2,1) forwards}.curtain-right{right:0;animation:curtainRight 2s cubic-bezier(.7,0,.2,1) forwards}
+    @keyframes curtainLeft{to{transform:translateX(-100%)}}@keyframes curtainRight{to{transform:translateX(100%)}}
+    .curtain-message{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#333;font-size:2rem;z-index:1}.curtain-message span{font-size:1rem;margin-top:.5rem;color:#777}
+    .cute-wish{animation:wishIn .8s ease both}.wish-heart{font-size:3.5rem;animation:float 1.5s ease-in-out infinite alternate}.cute-wish h2{margin-top:.4rem}.birthday-video{width:100%;max-height:520px;margin:1rem auto;border-radius:14px;background:#000;border:1px solid var(--card-border);display:block}.video-note{font-size:.8rem;color:#777}.final-message{width:100%;margin-top:1.5rem}.running-bear{position:relative;height:85px;overflow:hidden;margin-bottom:1rem}.bear{position:absolute;left:-70px;top:5px;font-size:3.8rem;animation:bearRun 5s linear infinite}.banner{position:absolute;top:19px;left:50%;transform:translateX(-50%);background:#fff;color:#222;padding:.45rem .75rem;border-radius:8px;border:2px solid #ff4d6d;font-weight:900;font-size:.78rem;white-space:nowrap;box-shadow:0 5px 12px rgba(0,0,0,.35)}
+    @keyframes bearRun{0%{left:-70px;transform:translateY(0)}45%{transform:translateY(-5px)}100%{left:calc(100% + 20px);transform:translateY(0)}}
+    .message-card{background:rgba(22,22,34,.97);border:1px solid var(--accent);border-radius:18px;padding:1.6rem 1.3rem;box-shadow:0 0 30px rgba(255,77,109,.18);text-align:center}.message-card p{color:#f3f3f8;margin-bottom:1.1rem}.message-card .last-line{color:var(--accent);font-weight:800;font-size:1.18rem;margin-bottom:0}
+    @keyframes wishIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+    @media(max-width:480px){.scrapbook-board{grid-template-columns:repeat(2,1fr);gap:12px;padding:12px}.scrap-photo span{font-size:.68rem}.curtain-stage{height:240px}.banner{font-size:.68rem}}
+</style>
+</head>
+<body>
+<audio id="audio-part1" src="birthday-song.mp3" loop preload="auto"></audio>
+<audio id="audio-part2" src="emotional-song.mp3" loop preload="auto"></audio>
+
+<section class="screen active" id="screen-1">
+  <div class="terminal-box" id="terminal"><div class="terminal-line">&gt; Initializing Chikloo.exe...</div></div>
+  <div id="gate-controls" style="display:none;width:100%"><h2>Hey, Baby.</h2><p>Security clearance required to enter.</p><button class="btn" onclick="nextScreen(2)">DON'T CLICK THIS</button></div>
+</section>
+
+<section class="screen" id="screen-2"><h2>Select Your Birthday Package 🎁</h2><p>Choose wisely. Only one unlocks audio clearance for Level 24.</p><div class="box-grid"><div class="mystery-box" onclick="triggerMusic()"><span style="font-size:2.2rem;display:block;margin-bottom:.5rem">🎁</span>OPEN ME</div><div class="mystery-box" onclick="triggerMusic()"><span style="font-size:2.2rem;display:block;margin-bottom:.5rem">🎁</span>NOT THIS ONE</div><div class="mystery-box" onclick="triggerMusic()"><span style="font-size:2.2rem;display:block;margin-bottom:.5rem">🎁</span>SERIOUSLY, DON'T</div></div><p class="tiny">(Hint: obviously every box is suspicious.)</p></section>
+
+<section class="screen" id="screen-3"><h2>CLUE #01 🕵️</h2><p>Someone has been hiding memories for you.<br><small>Hint: Aap unhe "mera safe space" kehte ho. ❤️</small></p><div class="hunt-grid"><div class="hunt-tile" onclick="checkHunt(this,false)">🔒</div><div class="hunt-tile" onclick="checkHunt(this,false)">🔒</div><div class="hunt-tile" onclick="checkHunt(this,true)">🔒</div><div class="hunt-tile" onclick="checkHunt(this,false)">🔒</div><div class="hunt-tile" onclick="checkHunt(this,false)">🔒</div><div class="hunt-tile" onclick="checkHunt(this,false)">🔒</div></div><p id="hunt-feedback" style="min-height:1.5em;font-weight:600"></p></section>
+
+<section class="screen" id="screen-4"><h2>Our Little Universe 📸</h2><p id="card-counter">Memory 1 of 3 (Tap card to flip)</p><div class="polaroid-container" onclick="flipCard()"><div class="polaroid" id="polaroid-card"><div class="polaroid-front"><img id="card-img" src="memory-01.jpg" alt="Memory"><p id="card-title">Exhibit A: Sabse Bada Nautanki 🐒</p></div><div class="polaroid-back"><p id="card-desc">"Scientifically proven: 90% cuteness, 10% bina baat ke nakhre, aur 100% sirf mera. Return ya exchange policy bilkul available nahi hai."</p></div></div></div><button class="btn" id="gallery-next" onclick="nextMemory()">Next Memory →</button></section>
+
+<section class="screen" id="screen-5">
+  <h2>Chikloo's Scrapbook ✨</h2>
+  <p>Little moments, cut into tiny memories just for you. ❤️</p>
+  <div class="scrapbook-board">
+    <div class="scrap-photo p1"><img src="memory-04.jpg" alt="Scrapbook memory 1"><span>us ❤️</span></div>
+    <div class="scrap-photo p2"><img src="memory-05.jpg" alt="Scrapbook memory 2"><span>my person 🫶🏻</span></div>
+    <div class="scrap-photo p3"><img src="memory-06.jpg" alt="Scrapbook memory 3"><span>cutuuu 🥹</span></div>
+    <div class="scrap-photo p4"><img src="memory-07.jpg" alt="Scrapbook memory 4"><span>mera bholu 🐒</span></div>
+    <div class="scrap-photo p5"><img src="memory-08.jpg" alt="Scrapbook memory 5"><span>safe space 🏡</span></div>
+    <div class="scrap-photo p6"><img src="memory-09.jpg" alt="Scrapbook memory 6"><span>forever? ❤️</span></div>
+  </div>
+  <p id="film-counter" class="scrap-note">Six tiny snapshots. One very big love.</p>
+  <button class="btn" onclick="nextScreen(6)">Keep going →</button>
+</section>
+
+<section class="screen" id="screen-6"><h2>Security Checkpoint 🧠</h2><p>Prove you are the real Chikloo to proceed.</p><div class="info-card"><h3>Duniya mein sabse zyada cute kaun hai?</h3><div class="quiz-options"><button class="quiz-btn" onclick="answerQuiz(true)">A) Obviously Chikloo / Patidev (Bina kisi doubt ke)</button><button class="quiz-btn" onclick="answerQuiz(false)">B) Any random person</button><button class="quiz-btn" onclick="answerQuiz(true)">C) Bholu Bandar himself</button></div><p id="quiz-feedback" style="margin-top:1rem;min-height:1.4em;font-weight:600"></p></div></section>
+
+<section class="screen" id="screen-7"><h2>THE CHIKLOO AWARDS 🏆</h2><p>Official annual recognition ceremony for Level 24.</p><div class="info-card"><span class="trophy-icon">🏆</span><h3 id="award-title">Best Bholu Bandar Award</h3><p id="award-desc">24/7 bina baat ke nautanki aur cuteness dikhane ke liye.</p><button class="btn" id="award-btn" onclick="nextAward()">Accept Award</button></div></section>
+
+<section class="screen" id="screen-8"><h2>Make A Wish! 🎂</h2><p id="cake-instruction">Touch each candle to blow it out ✨</p><div class="cake-container"><div class="cake"><div class="plate"></div><div class="layer layer-bottom"></div><div class="layer layer-middle"></div><div class="layer layer-top"></div><div class="candle" onclick="blowCandle(this)"><div class="flame"></div><div class="smoke"></div></div><div class="candle" onclick="blowCandle(this)"><div class="flame"></div><div class="smoke"></div></div><div class="candle" onclick="blowCandle(this)"><div class="flame"></div><div class="smoke"></div></div></div></div></section>
+
+<section class="screen" id="screen-9"><div class="letter-box" id="serious-sequence"><p class="fade-line highlight" id="line-1">Happy Birthday to youuuuuuuuuu mere pyare hubby chubby.♥️🤗🎈</p><p class="fade-line" id="line-2">Ik I'm not the one jo aapko khush kar sakta hai, per I tried, aap ko mujhpe bharosa ho jaye thoda sa 😶‍🌫️</p><p class="fade-line" id="line-3">Aaj aapka birthday hai to happy birthday 🎂🎈 mere cutu. I wish you'll be with me for my whole life 🧬. We'll explore the world together 🌍 ❤️💜</p><p class="fade-line" id="line-4">I'll cook for you, I'll do laundry for you, I'll give massage to you when you will be exhausted 🫩😭🫢❤️</p><p class="fade-line" id="line-5">And sorry is saal ke liye... Ye saal achchi nhi thi maine bahut sari Galatiyan ki thi uske liye sorry. Aapki life m problems aagyin itni sari uske liye bhi sorry 🥺</p><p class="fade-line" id="line-6">Mera intention aapse door jana to kabhi nhi hota... Main to aapse pyar karta hoon bahut 😭 Bas itna hi pata hai mujhe.</p><p class="fade-line" id="line-7">Aaj aap khush rho aur aap jaldi successful ho jao taki main aapse kuch bhi mang sakun 🫢❤️ kabhi bhi...</p><p class="fade-line" id="line-8">Aapki job lag jaye phir mujhe ghumane le chalna free main 🥺❤️ Please mere paas paise nhi honge na.</p><p class="fade-line" id="line-9">Aur gareebi mein main hi sath tha to ameeri mein bhi main hi rahunga bas. 🤗♥️🥳</p><p class="fade-line highlight" id="line-10">Happy Birthday bholu bandar 🫢🫢♥️ Jaldi se jaldi theek ho jao mere chikooo 💜🎈❤️🥳♥️🫶🏻🧿😘</p></div><button class="btn" id="serious-btn" style="display:none;margin-top:1.5rem" onclick="nextScreen(10)">...or did you find everything? 🎁</button></section>
+
+<section class="screen" id="screen-10">
+  <h2>You unlocked all secret chapters. ❤️</h2>
+  <div id="final-gift-trigger" class="gift-trigger" onclick="triggerGrandFinale()">
+    <span>🎁</span>
+    <p>CLICK TO REVEAL THE FINAL GIFT</p>
+  </div>
+
+  <div id="final-block" style="display:none;width:100%">
+    <h1 style="color:var(--accent);font-size:2.2rem">Happy 24th Birthday, Chikloo! ❤️</h1>
+    <div class="montage-wrapper" id="montage"></div>
+    <p class="name-roll">From the person who will always call you...<br><strong>Baby.</strong><br><strong>Cutuuu.</strong><br><strong>Bholu Bandar.</strong><br><strong>Hubby.</strong><br><strong>Patidev ji.</strong><br><strong>Chikloo. ❤️</strong></p>
+    <button class="btn pulse" onclick="openVideoSurprise()">ONE MORE SURPRISE ✨</button>
+  </div>
+
+  <div id="video-surprise" class="video-surprise" style="display:none">
+    <div class="curtain-stage" id="curtain-stage">
+      <div class="curtain curtain-left"></div><div class="curtain curtain-right"></div>
+      <div class="curtain-message">🔐<br><span>One last little surprise...</span></div>
+    </div>
+    <div id="cute-wish" class="cute-wish" style="display:none">
+      <div class="wish-heart">💗</div>
+      <h2>Unlocked: A wish from my heart ✨</h2>
+      <p>May your 24th year be full of peace, success, laughter, cuddles and all the happiness you deserve.</p>
+      <p><strong>Now watch this... it's from me. 🥺❤️</strong></p>
+      <video id="birthday-video" class="birthday-video" controls playsinline preload="metadata">
+        <source src="birthday-video.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <p id="video-note" class="video-note">Add your recorded video as <strong>birthday-video.mp4</strong> in the same folder as index.html.</p>
+      <button id="end-video-btn" class="btn" style="display:none" onclick="endVideoSurprise()">END THIS ❤️</button>
+    </div>
+  </div>
+
+  <div id="final-message" class="final-message" style="display:none">
+    <div class="running-bear"><span class="bear">🐻</span><span class="banner">HAPPY BIRTHDAY 🎈</span></div>
+    <div class="message-card">
+      <p>Oyee mera bholu bandar 😘😘<br>Happy Birthday aaj khush rehna</p>
+      <p>Aur promise karo mere sath hi rehna bas please 🥺<br>Itna bhi nhi mang sakta kya apne bholu bandar se<br>Please mere chikloooo 😘😘😘🧿</p>
+      <p>Shree ji meri baat maan ke mere hubby ko mujhse door mat Jane dena kabhi ♥️🫶🏻</p>
+      <p class="last-line">Happiest birthday my loveeee ♥️😘</p>
+    </div>
+  </div>
+</section>
+
+<script>
+const images=Array.from({length:14},(_,i)=>`memory-${String(i+1).padStart(2,'0')}.jpg`);
+const memories=[
+['Exhibit A: Sabse Bada Nautanki 🐒','Scientifically proven: 90% cuteness, 10% bina baat ke nakhre, aur 100% sirf mera. Return ya exchange policy bilkul available nahi hai.'],
+['Exhibit B: Mr. Handsome 😌','Kabhi serious, kabhi cute, aur kabhi itne dramatic ki Netflix ko bhi competition mil jaye.'],
+['Exhibit C: My Favorite Human ❤️','Aapko dekh ke ek hi thought aata hai: haan bhai, isi ko tang karna hai poori life.']
+];
+const films=[
+['Mere Pyare Hubby Chubby ❤️','Mera favorite comfort zone, mera safe space, aur meri har smile ki wajah.'],
+['Bholu Bandar Energy 🐒','Aapki smile = meri weakness. Aapki nautanki = meri daily entertainment.'],
+['Certified Cutuuu 🥹','Photo chahe jaisi ho, mere liye caption hamesha: "mera wala handsome."'],
+['Partner In Crime 🤝','Thodi si masti, thoda sa pagalpan, aur bahut saari memories.'],
+['My Safe Space 🫶🏻','Aapke saath normal moments bhi somehow special ban jaate hain.'],
+['Level 24 Unlocked 🎮❤️','Aur ab next level bhi saath mein hi unlock karna hai.']
+];
+let memoryIndex=0,filmIndex=0,awardIndex=0,blown=0,montageIndex=0,montageTimer=null;
+const awards=[['Best Bholu Bandar Award','24/7 bina baat ke nautanki aur cuteness dikhane ke liye.'],['Most Huggable Human Award','Emergency hugs, cuddles aur emotional support ke unlimited quota ke liye.'],['Best Hubby Chubby Award','Meri life ko thoda zyada cute, funny aur memorable banane ke liye.']];
+
+function nextScreen(n){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));const next=document.getElementById(`screen-${n}`);if(!next)return;next.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});handleScreenInit(n)}
+function safePlay(audio){if(!audio)return;audio.play().catch(()=>{})}
+function stopAudio(id){const a=document.getElementById(id);if(a){a.pause();a.currentTime=0}}
+function handleScreenInit(n){
+ if(n===3){document.getElementById('hunt-feedback').textContent='Find the lucky lock. 👀'}
+ if(n===4){memoryIndex=0;renderMemory()}
+ if(n===5){}
+ if(n===6){document.getElementById('quiz-feedback').textContent='Choose carefully... the security camera is watching. 👀'}
+ if(n===7){awardIndex=0;renderAward()}
+ if(n===8){blown=0;document.querySelectorAll('.candle').forEach(c=>c.classList.remove('blown'));document.getElementById('cake-instruction').textContent='Touch each candle to blow it out ✨'}
+ if(n===9){startLetter()}
+ if(n===10){document.getElementById('final-block').style.display='none';document.getElementById('final-gift-trigger').style.display='block';document.getElementById('video-surprise').style.display='none';document.getElementById('final-message').style.display='none';clearInterval(montageTimer)}
+}
+function boot(){const terminal=document.getElementById('terminal');const lines=['> Loading birthday database...','> Scanning memory archive...','> Finding Chikloo...','> Security level: ABSURDLY CUTE','> Level 24 detected.','> Access granted. ❤️'];let i=0;const timer=setInterval(()=>{const d=document.createElement('div');d.className='terminal-line';d.textContent=lines[i++];terminal.appendChild(d);if(i===lines.length){clearInterval(timer);setTimeout(()=>document.getElementById('gate-controls').style.display='block',500)}},650)}
+function triggerMusic(){const a=document.getElementById('audio-part1');safePlay(a);if(window.confetti)confetti({particleCount:90,spread:80,origin:{y:.65}});setTimeout(()=>nextScreen(3),900)}
+function checkHunt(el,correct){if(correct){el.textContent='🔓';el.style.borderColor='var(--accent)';document.getElementById('hunt-feedback').textContent='Correct! The memory vault is open. ❤️';if(window.confetti)confetti({particleCount:70,spread:70});setTimeout(()=>nextScreen(4),800)}else{el.textContent='❌';document.getElementById('hunt-feedback').textContent='Nope 😭 Try another lock.';setTimeout(()=>el.textContent='🔒',500)}}
+function flipCard(){document.getElementById('polaroid-card').classList.toggle('flipped')}
+function renderMemory(){const m=memories[memoryIndex];document.getElementById('polaroid-card').classList.remove('flipped');document.getElementById('card-img').src=images[memoryIndex];document.getElementById('card-title').textContent=m[0];document.getElementById('card-desc').textContent=m[1];document.getElementById('card-counter').textContent=`Memory ${memoryIndex+1} of ${memories.length} (Tap card to flip)`;document.getElementById('gallery-next').textContent=memoryIndex===memories.length-1?'Enter the scrapbook →':'Next Memory →'}
+function nextMemory(){if(memoryIndex<memories.length-1){memoryIndex++;renderMemory()}else nextScreen(5)}
+function renderFilm(){const f=films[filmIndex];document.getElementById('film-img').src=images[filmIndex+3];document.getElementById('film-text').innerHTML=`<strong>${f[0]}</strong> ${f[1]}`;document.getElementById('film-counter').textContent=`Moment ${filmIndex+1} of ${films.length}`;document.getElementById('film-btn').textContent=filmIndex===films.length-1?'Proceed to security →':'Next Moment →'}
+function nextFilm(){if(filmIndex<films.length-1){filmIndex++;renderFilm()}else nextScreen(6)}
+function answerQuiz(correct){const f=document.getElementById('quiz-feedback');if(correct){f.textContent='Correct. Obviously. Security clearance approved. 😌❤️';f.style.color='var(--accent)';if(window.confetti)confetti({particleCount:80,spread:80});setTimeout(()=>nextScreen(7),900)}else{f.textContent='WRONG. How dare you. 😂 Try again.';f.style.color='#ff3366'}}
+function renderAward(){document.getElementById('award-title').textContent=awards[awardIndex][0];document.getElementById('award-desc').textContent=awards[awardIndex][1];document.getElementById('award-btn').textContent=awardIndex===awards.length-1?'Accept Final Award ❤️':'Accept Award'}
+function nextAward(){if(awardIndex<awards.length-1){awardIndex++;renderAward()}else{if(window.confetti)confetti({particleCount:120,spread:100,origin:{y:.6}});setTimeout(()=>nextScreen(8),800)}}
+function blowCandle(c){if(c.classList.contains('blown'))return;c.classList.add('blown');blown++;if(blown===3){document.getElementById('cake-instruction').textContent='Wish locked in. 🎂✨❤️';if(window.confetti)confetti({particleCount:130,spread:100,origin:{y:.55}});setTimeout(()=>nextScreen(9),1100)}}
+function startLetter(){stopAudio('audio-part1');const a=document.getElementById('audio-part2');safePlay(a);document.querySelectorAll('.fade-line').forEach(x=>x.classList.remove('show'));document.getElementById('serious-btn').style.display='none';let i=1;const reveal=()=>{const line=document.getElementById(`line-${i}`);if(line)line.classList.add('show');i++;if(i<=10)setTimeout(reveal,1700);else setTimeout(()=>document.getElementById('serious-btn').style.display='inline-block',1200)};setTimeout(reveal,400)}
+function fadeOutAudio(audio,duration=1800){if(!audio)return;const start=audio.volume;const steps=30;let i=0;const timer=setInterval(()=>{i++;audio.volume=Math.max(0,start*(1-i/steps));if(i>=steps){clearInterval(timer);audio.pause();audio.volume=start;}},duration/steps)}
+function triggerGrandFinale(){const block=document.getElementById('final-block');block.style.display='block';document.getElementById('final-gift-trigger').style.display='none';buildMontage();const a=document.getElementById('audio-part2');safePlay(a);if(window.confetti){confetti({particleCount:180,spread:120,origin:{y:.55}});setTimeout(()=>confetti({particleCount:120,angle:60,spread:70,origin:{x:0,y:.6}}),300);setTimeout(()=>confetti({particleCount:120,angle:120,spread:70,origin:{x:1,y:.6}}),500)}}
+function buildMontage(){const wrap=document.getElementById('montage');wrap.innerHTML='';images.forEach((src,i)=>{const img=document.createElement('img');img.className='montage-img'+(i===0?' active-slide':'');img.src=src;img.alt='Birthday memory '+(i+1);wrap.appendChild(img)});montageIndex=0;clearInterval(montageTimer);montageTimer=setInterval(()=>{const imgs=wrap.querySelectorAll('.montage-img');if(!imgs.length)return;imgs[montageIndex].classList.remove('active-slide');montageIndex=(montageIndex+1)%imgs.length;imgs[montageIndex].classList.add('active-slide')},2200)}
+function openVideoSurprise(){const a=document.getElementById('audio-part2');fadeOutAudio(a,1800);document.getElementById('final-block').style.display='none';const vs=document.getElementById('video-surprise');vs.style.display='block';document.getElementById('cute-wish').style.display='none';document.getElementById('end-video-btn').style.display='none';const video=document.getElementById('birthday-video');video.pause();video.currentTime=0;setTimeout(()=>{document.getElementById('curtain-stage').style.display='none';document.getElementById('cute-wish').style.display='block';video.play().catch(()=>{});},2200)}
+function endVideoSurprise(){const a=document.getElementById('audio-part2');a.volume=1;safePlay(a);document.getElementById('video-surprise').style.display='none';document.getElementById('final-message').style.display='block';if(window.confetti){confetti({particleCount:180,spread:110,origin:{y:.5}})}}
+document.addEventListener('DOMContentLoaded',()=>{const video=document.getElementById('birthday-video');if(video)video.addEventListener('ended',()=>document.getElementById('end-video-btn').style.display='inline-block')});
+function celebrateAgain(){endVideoSurprise()}
+boot();
+</script>
+</body>
+</html>
